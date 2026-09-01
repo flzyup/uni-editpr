@@ -1,3 +1,5 @@
+
+
 # Uni Editor
 
 [![GitHub](https://img.shields.io/badge/GitHub-flzyup/uni--editor-blue?logo=github)](https://github.com/flzyup/uni-editor)
@@ -49,7 +51,7 @@ Uni Editor 是一个现代化的、所见即所得的 Markdown 创作与发布�
 - `src/components/CardsPreview.vue`：卡片封面生成、主题切换、图片导出
 - `src/utils/article.js`：长文分块与卡片化、阅读时长估算
 - `src/utils/copy.js`：构造公众号 HTML（带内联样式）
-- `src/styles/base.css` / `src/styles/themes.css`：全局样式与主题变量
+- `src/styles/index.less` / `src/styles/less/**`：全局样式与 Less 主题变量
 
 ## 使用提示
 - 复制为公众号格式：现代浏览器支持以 `text/html` 粘贴来保留样式；如遇限制将回退为纯文本复制。
